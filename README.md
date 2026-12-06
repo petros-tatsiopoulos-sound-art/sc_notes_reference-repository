@@ -17,6 +17,7 @@ Prof. Stelios Gianoulakis CMRC
 Prof. Christos Cladas EPIPSI
 Petar Terziev
 Panagiotis Kiousis
+Thodoris Karavas
 Prof. Timothy Ward ACG
 Dr. Polixeni Georgila
 scsynth forum
@@ -35,4 +36,6 @@ Dimitris Tibisrani
 Orpheus Samios Parschis
 Panagiotis Bogeas
 Leonidas Lefkovits
+Maria Jacobs
 Giannis Tsikriteas
+Aikaterini Digridaki
