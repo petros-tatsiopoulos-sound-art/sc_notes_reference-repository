@@ -9,19 +9,21 @@ Ioulia Psimouli
 Ilias Tatsiopoulos
 Katerina Tatsiopoulou
 Chris Tatsiopoulos
-Prof. Nikos Harizanos
-Prof. Stelios Gianoulakis
-Prof. Christos Cladas
+Sabri Al Sharif
+Prof. Nikos Petropoulos NTUA
+Prof. Nikos Harizanos CMRC
+Prof. Stelios Gianoulakis CMRC
+Prof. Christos Cladas EPIPSI
 Petar Terziev
 Panagiotis Kiousis
-Prof. Timothy Ward
+Prof. Timothy Ward ACG
 Dr. Polixeni Georgila
 scsynth forum
 Ioannis Karitinos
 Tasos Nyfadopoulos
-Prof. Jonathan Bepler
-Prof. Heike Schupelius
-Prof. Paul Modler
+Prof. Jonathan Bepler HFG
+Prof. Heike Schupelius HFG
+Prof. Paul Modler HFG
 Jonas Von Lenthe
 Linda Heckmann
 Immo Fattroth
