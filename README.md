@@ -10,6 +10,7 @@ Ilias Tatsiopoulos
 Katerina Tatsiopoulou
 Chris Tatsiopoulos
 Sabri Al Sharif
+Nikos Gazepis
 Prof. Nikos Petropoulos NTUA
 Prof. Nikos Harizanos CMRC
 Prof. Stelios Gianoulakis CMRC
